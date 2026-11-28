@@ -1,9 +1,3 @@
-[b][Hr][nation]HMNB Kingsport[/nation] [/b] ||| [b]Imperial Navy HQ[/b]
-Walbardian |&amp;#9875;| Naval Land Sea Command HQ
-
-&amp;#128305; Walbard Commands the Seven Seas!
-
-[hr][hr]King-Emperor: [nation]King Carlisle I[/nation]
-Queen-Empress: [nation]Queen Amelie I[/nation]
-Region: [region]The Empire of Walbard[/region][hr]&amp;#128170; [b]Fortitudo per Unitatem et Imperium[/b]
-&amp;#128081; [I]Pax Walbardia &#149; Imperium Infinitum[/I]
+HM [color=440117][b]NB-05 &amp;#9875; Kingsport[/color][/b] [color=001745]Royal Navy[/color]
+Home Port of WIN-41 [nation]HMS Coronation[/nation]
+Home Port of WIN-64 [nation]HMS Kingsport[/nation]
