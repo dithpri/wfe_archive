@@ -6,12 +6,12 @@ A region for the provinces of [nation]Colmis[/nation].
 [b]Minor Provinces[/b]
 [nation]Spahnea[/nation], [nation]Antonan[/nation], [nation]Celleo[/nation], [nation]Marshin[/nation], [nation]Levenly[/nation], [nation]Gravilant[/nation], [nation]Bramfeld-Pilizana[/nation], [nation]Ashailay[/nation], [nation]Casilam[/nation], [nation]Jaria-Bomwell[/nation], [nation]Raimell[/nation], [nation]Luverica[/nation], [nation]Empalion[/nation], [nation]Josoler-Maulia[/nation], [nation]Avelena[/nation], [nation]Hipcha[/nation], [nation]Marbolan[/nation]
 
-[nation]Westrath[/nation] [i]and its City-States[/i]
-[nation]Melendave[/nation], [nation]Tediugh[/nation], [nation]Nolabean[/nation], [nation]Mackleven[/nation], [nation]Cherush[/nation], [nation]Dunath[/nation], [nation]Antonera[/nation], [nation]Calram[/nation], [nation]Everstaff[/nation], [nation]Crossory[/nation]
+[i]City-States[/i]
+[nation]Frauley[/nation], [nation]Josoler[/nation], [nation]Mettino[/nation], [nation]Melendave[/nation], [nation]Tediugh[/nation], [nation]Nolabean[/nation], [nation]Mackleven[/nation], [nation]Cherush[/nation], [nation]Dunath[/nation], [nation]Antonera[/nation], [nation]Calram[/nation], [nation]Everstaff[/nation], [nation]Crossory[/nation]
 
 [nation]Ionata Capital District[/nation] [i]boroughs[/i]:
 [nation]Holy Talitha[/nation], [nation]Giddibash[/nation], [nation]Cipori[/nation], [nation]Canturin[/nation]
 
-For trading cards planned, see [region]Catholic Art Gallery[/region] and [region]Here Lies Squidwards Hopes and Dreams[/region]
+For trading cards planned, see [region]Here Lies Squidwards Hopes and Dreams[/region] and [region]Catholic Art Gallery[/region] 
 
 Thanks for stopping by. Have a good day! 
