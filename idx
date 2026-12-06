@@ -32829,6 +32829,8 @@ archive/blood_chapel.txt
 archive/blood_clan.txt
 archive/blood_council.txt
 archive/blood_crown.txt
+archive/blood_debt.txt
+archive/blood_debt_juggernaut_mode.txt
 archive/blood_diamond.txt
 archive/blood_empire.txt
 archive/blood_for_blood.txt
@@ -38564,6 +38566,7 @@ archive/calculated_chaos_region.txt
 archive/calculating.txt
 archive/calculation_of_the_biblioklept.txt
 archive/calculus.txt
+archive/calculus_equations.txt
 archive/calculus_fun_time.txt
 archive/calcurren.txt
 archive/calcutta.txt
@@ -44031,6 +44034,7 @@ archive/ces_diplomacy_club.txt
 archive/ceta.txt
 archive/cetaas.txt
 archive/cetacea.txt
+archive/cetaceaform.txt
 archive/cetacean.txt
 archive/cetacean_league.txt
 archive/cetacia.txt
@@ -51510,6 +51514,7 @@ archive/community_of_economic_cooperation.txt
 archive/community_of_europe.txt
 archive/community_of_europeans.txt
 archive/community_of_european_kingdoms.txt
+archive/community_of_european_railway.txt
 archive/community_of_evokice.txt
 archive/community_of_francophonic_nations.txt
 archive/community_of_free_america.txt
@@ -69549,6 +69554,7 @@ archive/dumb_idiot_land_for_smart_cool_boys.txt
 archive/dumb_land.txt
 archive/dumb_land_of_rebellion.txt
 archive/dumb_little_island.txt
+archive/dumb_little_puppet_storage.txt
 archive/dumb_nation.txt
 archive/dumb_people.txt
 archive/dumb_place_for_my_extra_nations.txt
@@ -97814,6 +97820,7 @@ archive/gongzhong.txt
 archive/goniland.txt
 archive/goninan.txt
 archive/goninan_news_press.txt
+archive/goninan_recruitment_agency.txt
 archive/goninan_research_team.txt
 archive/goninan_rp.txt
 archive/gonirus.txt
@@ -102830,6 +102837,7 @@ archive/guarks.txt
 archive/guaro_region.txt
 archive/guarulhos.txt
 archive/guastafar.txt
+archive/guastan.txt
 archive/guatan.txt
 archive/guatanic.txt
 archive/guatano.txt
@@ -132470,6 +132478,7 @@ archive/kepler_f.txt
 archive/kepler_peace_and_security_association.txt
 archive/kepler_zone.txt
 archive/keplinger_class_united.txt
+archive/keploneian_puppet_storage.txt
 archive/kepodee.txt
 archive/keport.txt
 archive/keppethlandia.txt
@@ -147655,6 +147664,7 @@ archive/lorihip.txt
 archive/lorimar.txt
 archive/lorinean_union.txt
 archive/loriqec.txt
+archive/loris.txt
 archive/lorisian_confederacy.txt
 archive/loritae.txt
 archive/loritanra.txt
@@ -149087,6 +149097,7 @@ archive/lunethia.txt
 archive/lungariad.txt
 archive/lungmen.txt
 archive/lungmen_outskirts.txt
+archive/lungskull.txt
 archive/lungsod_ng_maynila.txt
 archive/lunia.txt
 archive/lunia_prodaria.txt
@@ -167037,6 +167048,7 @@ archive/neustadt_an_der_weinstrasse.txt
 archive/neustrainia.txt
 archive/neustriana.txt
 archive/neuterra.txt
+archive/neutonia.txt
 archive/neutopia.txt
 archive/neutopia_2.txt
 archive/neutorica.txt
@@ -169171,6 +169183,7 @@ archive/new_korean_federation_of_earth.txt
 archive/new_korean_peninsula.txt
 archive/new_korean_states.txt
 archive/new_korean_union.txt
+archive/new_korea_peninsula.txt
 archive/new_kosovo.txt
 archive/new_kotturheim.txt
 archive/new_koven_a_union_of_imperials_colony.txt
@@ -173070,6 +173083,8 @@ archive/norfonnyregion.txt
 archive/norfricun.txt
 archive/norgaardia.txt
 archive/norgapeo.txt
+archive/norgates.txt
+archive/norgaytes.txt
 archive/norge.txt
 archive/norgelian_empire.txt
 archive/norgesveldet.txt
@@ -187750,6 +187765,7 @@ archive/peacecresent.txt
 archive/peacefarmers.txt
 archive/peaceful.txt
 archive/peacefull.txt
+archive/peacefulland.txt
 archive/peacefulnations.txt
 archive/peacefulness_region.txt
 archive/peacefulpeace.txt
@@ -194354,6 +194370,7 @@ archive/potsdam_coalition.txt
 archive/potsylvania.txt
 archive/potterway.txt
 archive/potter_county.txt
+archive/potto.txt
 archive/pottonland.txt
 archive/pottsfield_collective_of_nations.txt
 archive/pottsville.txt
@@ -195199,6 +195216,7 @@ archive/prince_regent.txt
 archive/principados_unidos.txt
 archive/principalian_executive.txt
 archive/principaliity_of_sealand.txt
+archive/principalitatude_du_jackystan.txt
 archive/principalities_of_best_stanistan.txt
 archive/principalities_of_brazil.txt
 archive/principalities_of_london_and_astoria.txt
@@ -208101,6 +208119,7 @@ archive/republican_paradise.txt
 archive/republican_party.txt
 archive/republican_party_gop.txt
 archive/republican_party_of_nationstates.txt
+archive/republican_party_usa.txt
 archive/republican_primary.txt
 archive/republican_principality_of_zeon.txt
 archive/republican_proposal.txt
@@ -220642,6 +220661,7 @@ archive/sernet.txt
 archive/sernetian_commonwealth.txt
 archive/sernetian_lands_and_colonies.txt
 archive/sernetian_places.txt
+archive/serne_communist.txt
 archive/sernf.txt
 archive/serob.txt
 archive/serocasan_sedistarian_conquardate.txt
@@ -230008,6 +230028,7 @@ archive/sovereign_realm_of_amstadt_and_oudenburg.txt
 archive/sovereign_region_of_changign_flags.txt
 archive/sovereign_region_of_changing_flags.txt
 archive/sovereign_region_of_united_nations.txt
+archive/sovereign_seven.txt
 archive/sovereign_shore.txt
 archive/sovereign_six.txt
 archive/sovereign_socialist_states.txt
@@ -260442,6 +260463,7 @@ archive/the_earth_after_the_disaster.txt
 archive/the_earth_alliance.txt
 archive/the_earth_and_universe_of_2100.txt
 archive/the_earth_bloc.txt
+archive/the_earth_community.txt
 archive/the_earth_defence_force.txt
 archive/the_earth_defense_colonies.txt
 archive/the_earth_empire.txt
@@ -312528,6 +312550,7 @@ archive/too_weird_to_fail.txt
 archive/top.txt
 archive/topaz.txt
 archive/topazia.txt
+archive/topa_ect.txt
 archive/topcornion.txt
 archive/topea_governing_council.txt
 archive/toped.txt
@@ -335795,6 +335818,7 @@ archive/waldonia.txt
 archive/waldorf.txt
 archive/waldorff.txt
 archive/waldorf_astoria.txt
+archive/waldoria.txt
 archive/waldo_arnhem_space_sector.txt
 archive/waldrop_world.txt
 archive/waldstaetten.txt
