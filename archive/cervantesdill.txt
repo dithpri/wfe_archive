@@ -1,5 +1,8 @@
 welcome to cervantesdill
 
+grand leader
+[nation]Cervantasdill[/nation]
+
 council
 [nation]dell pickles[/nation]
 [nation]the CIC[/nation]
