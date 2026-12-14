@@ -5264,6 +5264,7 @@ archive/afghanistann.txt
 archive/afghanistan_i.txt
 archive/afghaniston.txt
 archive/afghans.txt
+archive/afghan_embassy_region.txt
 archive/afghan_flag_assembly.txt
 archive/afghan_plains.txt
 archive/afghenstan.txt
@@ -5797,6 +5798,7 @@ archive/agles.txt
 archive/aglet.txt
 archive/aglia.txt
 archive/aglijan.txt
+archive/agloe.txt
 archive/aglor.txt
 archive/aglurg.txt
 archive/aglypt.txt
@@ -24068,6 +24070,7 @@ archive/a_glass_house.txt
 archive/a_gloomy_forest.txt
 archive/a_god_among_men.txt
 archive/a_golden_hell.txt
+archive/a_golden_horde.txt
 archive/a_golden_opportunity.txt
 archive/a_good_name.txt
 archive/a_good_nights_rest.txt
@@ -30645,6 +30648,7 @@ archive/bible.txt
 archive/bible_believers.txt
 archive/bible_believing_christians.txt
 archive/bible_belt.txt
+archive/biblical.txt
 archive/biblical_christians.txt
 archive/biblical_lands.txt
 archive/bibliotheca_alexandrina.txt
@@ -32973,6 +32977,7 @@ archive/blueberrymoon.txt
 archive/blueberry_alliance.txt
 archive/blueberry_blitz.txt
 archive/blueberry_cheesecake_kitkat.txt
+archive/blueberry_commune.txt
 archive/blueberry_sherbet.txt
 archive/blueberry_sugar.txt
 archive/blueberry_tarts.txt
@@ -33171,6 +33176,7 @@ archive/blue_violet_city.txt
 archive/blue_vortex.txt
 archive/blue_warzone.txt
 archive/blue_water.txt
+archive/blue_waters.txt
 archive/blue_waters_resort.txt
 archive/blue_water_fleet.txt
 archive/blue_water_road.txt
@@ -40344,6 +40350,7 @@ archive/cardboard_munchers.txt
 archive/cardboi.txt
 archive/cardcardcard.txt
 archive/cardcardcard2.txt
+archive/cardcollectionstorage.txt
 archive/carddumb.txt
 archive/cardead.txt
 archive/cardeese_montaklarin_treaty_organisation.txt
@@ -40450,6 +40457,7 @@ archive/card_1000000.txt
 archive/card_alliance.txt
 archive/card_alt_dump.txt
 archive/card_and_al_records.txt
+archive/card_bank_of_eurasia.txt
 archive/card_bois.txt
 archive/card_captor.txt
 archive/card_captors.txt
@@ -64033,6 +64041,7 @@ archive/destiny.txt
 archive/destinyland.txt
 archive/destinynation.txt
 archive/destiny_2.txt
+archive/destiny_and_riches.txt
 archive/destiny_aura.txt
 archive/destiny_island.txt
 archive/destiny_islands.txt
@@ -74272,6 +74281,7 @@ archive/el_comunidad_de_todos.txt
 archive/el_comunista_burges.txt
 archive/el_crossing.txt
 archive/el_cuarto.txt
+archive/el_dawla_el_yassiniya_version.txt
 archive/el_desierto.txt
 archive/el_de_jure.txt
 archive/el_diablos.txt
@@ -79398,6 +79408,7 @@ archive/evacen_commonwealth_of_nations.txt
 archive/evacia.txt
 archive/evacuation_squad.txt
 archive/evacup.txt
+archive/evac_industry.txt
 archive/evadalia.txt
 archive/evad_river_nations.txt
 archive/evalandish_alliance.txt
@@ -96933,6 +96944,7 @@ archive/glorious_roman_empire.txt
 archive/glorious_russian_empire.txt
 archive/glorious_sealand.txt
 archive/glorious_slavic_federation.txt
+archive/glorious_socialist_lands.txt
 archive/glorious_socialist_region_of_the_pigeon.txt
 archive/glorious_society_of_socialist_friendship.txt
 archive/glorious_south_american_empire.txt
@@ -121095,6 +121107,7 @@ archive/instunykan_archipelago.txt
 archive/instyunikan_archipelago.txt
 archive/instyunykan_archipelago.txt
 archive/insu.txt
+archive/insulaeli_neo.txt
 archive/insulae_familia.txt
 archive/insulae_imperialis.txt
 archive/insulae_mundi.txt
@@ -141108,6 +141121,7 @@ archive/la_seigneurie.txt
 archive/la_serenissima.txt
 archive/la_seventh_sea.txt
 archive/la_sixth_sea.txt
+archive/la_six_nine_sea.txt
 archive/la_six_seven_sea.txt
 archive/la_societe_des_nations.txt
 archive/la_solitude.txt
@@ -142609,6 +142623,7 @@ archive/legofi.txt
 archive/legogeeth_wolan.txt
 archive/legoland.txt
 archive/legonsfull.txt
+archive/legoons_island.txt
 archive/legora_state.txt
 archive/legoria.txt
 archive/legor_puppet.txt
@@ -145916,6 +145931,7 @@ archive/linoak.txt
 archive/linoke.txt
 archive/linoqiv.txt
 archive/linphea.txt
+archive/linrick.txt
 archive/lintawa_piers.txt
 archive/linth.txt
 archive/lintionville.txt
@@ -167602,6 +167618,7 @@ archive/newspaper_land.txt
 archive/newspeak.txt
 archive/newsstand.txt
 archive/newstone.txt
+archive/newsun.txt
 archive/news_and_information.txt
 archive/news_from_the_front.txt
 archive/news_land.txt
@@ -171198,6 +171215,7 @@ archive/nicholas_cage.txt
 archive/nicholas_cageonia.txt
 archive/nicholas_cages_united_conglomerate.txt
 archive/nicholas_ii.txt
+archive/nicholas_region.txt
 archive/nichols.txt
 archive/nicholson.txt
 archive/nichtfreien.txt
@@ -179749,6 +179767,7 @@ archive/ohio_rizlers.txt
 archive/ohio_skibidi.txt
 archive/ohio_skibidi_rizzlers.txt
 archive/ohio_skibidi_rizzlers_gyat.txt
+archive/ohio_state_university.txt
 archive/ohio_town.txt
 archive/ohio_two.txt
 archive/ohio_valley.txt
@@ -189136,6 +189155,7 @@ archive/perfectly_generic_system_of_mass_fun.txt
 archive/perfectly_normal_not_insane_people.txt
 archive/perfectus_dea_terram.txt
 archive/perfect_aim.txt
+archive/perfect_ambitions.txt
 archive/perfect_and_historic_alliance_of_nations.txt
 archive/perfect_circle.txt
 archive/perfect_enemy.txt
@@ -205380,6 +205400,19 @@ archive/refounded_united_nations_of_pandera.txt
 archive/refounded_zemisnorth.txt
 archive/refounder.txt
 archive/refounderless.txt
+archive/refounder_a.txt
+archive/refounder_b.txt
+archive/refounder_c.txt
+archive/refounder_d.txt
+archive/refounder_e.txt
+archive/refounder_f.txt
+archive/refounder_g.txt
+archive/refounder_h.txt
+archive/refounder_j.txt
+archive/refounder_k.txt
+archive/refounder_l.txt
+archive/refounder_m.txt
+archive/refounder_n.txt
 archive/refounding_limbo.txt
 archive/refound_land.txt
 archive/refound_region.txt
@@ -205802,6 +205835,7 @@ archive/regione_pecuniae.txt
 archive/regione_produrre_senza_frontiera.txt
 archive/regione_sardegna.txt
 archive/regione_siciliana.txt
+archive/regionforasinglenation.txt
 archive/regionformee.txt
 archive/regionforsports.txt
 archive/regionforweirdstuff.txt
@@ -231430,6 +231464,7 @@ archive/spirena.txt
 archive/spirerise.txt
 archive/spire_of_the_east.txt
 archive/spire_of_the_fallen_wolf.txt
+archive/spiridonova.txt
 archive/spiridor.txt
 archive/spirit.txt
 archive/spiritalia.txt
@@ -273341,6 +273376,7 @@ archive/the_imperial_state_of_rome.txt
 archive/the_imperial_state_of_steakia.txt
 archive/the_imperial_state_of_vollia.txt
 archive/the_imperial_steve_multiverse.txt
+archive/the_imperial_storm_port_of_kaeylyria.txt
 archive/the_imperial_storm_trooper_legion.txt
 archive/the_imperial_stronghold.txt
 archive/the_imperial_successor_states.txt
@@ -284920,6 +284956,7 @@ archive/the_northern_pacific_ocean.txt
 archive/the_northern_pacific_rim.txt
 archive/the_northern_pacific_union.txt
 archive/the_northern_pact.txt
+archive/the_northern_parliament.txt
 archive/the_northern_peninsula.txt
 archive/the_northern_people_of_peace.txt
 archive/the_northern_pines.txt
@@ -292782,6 +292819,7 @@ archive/the_republic_of_uzbekistan.txt
 archive/the_republic_of_valinoria.txt
 archive/the_republic_of_valtrad.txt
 archive/the_republic_of_vanuatu.txt
+archive/the_republic_of_varellia.txt
 archive/the_republic_of_venezuela.txt
 archive/the_republic_of_venice.txt
 archive/the_republic_of_vespera.txt
@@ -313683,6 +313721,7 @@ archive/transapol.txt
 archive/transassia.txt
 archive/transatlantic.txt
 archive/transatlantica.txt
+archive/transatlantic_accord.txt
 archive/transatlantic_alliance.txt
 archive/transatlantic_nation_union.txt
 archive/transatlantic_pact.txt
