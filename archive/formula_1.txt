@@ -1,31 +1,17 @@
-2026 Drivers
+2027 Drivers
 
-442 [color=#00D7B6]Antonelli[/color]** [nation]M e r c e d e s[/nation]
+[nation]M e r c e d e s[/nation] - [color=#00D7B6]Antonelli[/color]** &amp; [color=#00D7B6]Russell[/color]*
+[nation]R e d B u l l[/nation] - [color=#4781D7]Verstappen[/color]** &amp; [color=#4781D7]Hadjar[/color]
+[nation]M c L a r e n[/nation] - [color=#F47600]Norris[/color]** &amp; [color=#F47600]Piastri[/color]*
+[nation]F e r r a r I[/nation] - [color=#ED1131]Hamilton[/color]** &amp; [color=#ED1131]Leclerc[/color]*
+[nation]R a c I n g B u l l s[/nation] - [color=#6C98FF]Lawson[/color] &amp; [color=#6C98FF]Lindblad[/color]
+[nation]A l p I n e[/nation] - [color=#FD4BC7]Gasly[/color]* &amp; [color=#FD4BC7]Colapinto[/color]
+[nation]H a a s[/nation] - [color=#9C9FA2]Bearman[/color] &amp; [color=#9C9FA2]C&acirc;mara[/color]
+[nation]A u d i[/nation] - [color=#F50537]H&uuml;lkenberg[/color] - [color=#F50537]Bortoletto[/color]
+[nation]W i l l i a m s[/nation] - [color=#1868DB]Sainz[/color]* &amp; [color=#1868DB]Albon[/color]
+[nation]A s t o n M a r t i n[/nation] - [color=#229971]Alonso[/color]** &amp; [color=#229971]Stroll[/color]
+[nation]C a d i l l a c[/nation] - [color=#2d3460]Bottas[/color]* &amp; [color=#2d3460]Perez[/color]*
 
-341 [color=#4781D7]Verstappen[/color]** [nation]R e d B u l l[/nation]
-294 [color=#00D7B6]Russell[/color]* [nation]M e r c e d e s[/nation]
-284 [color=#F47600]Norris[/color]** [nation]M c L a r e n[/nation]
-283 [color=#ED1131]Hamilton[/color]** [nation]F e r r a r I[/nation]
-262 [color=#ED1131]Leclerc[/color]* [nation]F e r r a r i[/nation]
-200 [color=#F47600]Piastri[/color]* [nation]M c L a r e n[/nation]
-130 [color=#4781D7]Hadjar[/color] [nation]R e d B u l l[/nation]
-091 [color=#6C98FF]Lawson[/color] [nation]R a c I n g B u l l s[/nation] / [nation]R e d B u l l[/nation]
-054 [color=#FD4BC7]Gasly[/color]* [nation]A l p i n e[/nation]
-038 [color=#6C98FF]Lindblad[/color] [nation]R a c I n g B u l l s[/nation]
-035 [color=#FD4BC7]Colapinto[/color] [nation]A l p I n e[/nation]
-024 [color=#9C9FA2]Bearman[/color] [nation]H a a s[/nation]
-015 [color=#F50537]Bortoletto[/color] [nation]A u d i[/nation]
-014 [color=#F50537]H&uuml;lkenberg[/color] [nation]A u d i[/nation]
-011 [color=#1868DB]Sainz[/color]* [nation]W i l l i a m s[/nation]
-007 [color=#9C9FA2]Ocon[/color]* [nation]H a a s[/nation]
-007 [color=#229971]Alonso[/color]** [nation]A s t o n M a r t i n[/nation]
-005 [color=#1868DB]Albon[/color] [nation]W i l l i a m s[/nation]
-001 [color=#6C98FF]Tsunoda[/color] [nation]R a c I n g B u l l s[/nation]
-001 [color=#9C9FA2]Hirakawa[/color] [nation]H a a s[/nation]
-000 [color=#229971]Stroll[/color] [nation]A s t o n M a r t i n[/nation]
-000 [color=#2d3460]Bottas[/color]* [nation]C a d i l l a c[/nation]
-000 [color=#2d3460]Perez[/color]* [nation]C a d i l l a c[/nation]
-000 [color=#9C9FA2]C&acirc;mara[/color] [nation]H a a s[/nation]
 
 ** World Champion
 * Race Winner
