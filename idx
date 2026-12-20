@@ -6765,6 +6765,7 @@ archive/akoneko.txt
 archive/akop.txt
 archive/akora.txt
 archive/akoranga_hapori.txt
+archive/ako_ang_bagyo.txt
 archive/akp.txt
 archive/akpt.txt
 archive/akq.txt
@@ -28971,6 +28972,7 @@ archive/beighon.txt
 archive/beihai.txt
 archive/beijing.txt
 archive/beijing_city.txt
+archive/beijing_corn_john_xina.txt
 archive/beijing_district.txt
 archive/beijing_municipality.txt
 archive/beijing_pact.txt
@@ -31817,6 +31819,7 @@ archive/blackened_smoot.txt
 archive/blackere_republic.txt
 archive/blackfeather.txt
 archive/blackfire.txt
+archive/blackflag_united.txt
 archive/blackfoot_confederacy.txt
 archive/blackford.txt
 archive/blackforge.txt
@@ -74710,6 +74713,7 @@ archive/emirate_of_waadiya.txt
 archive/emirati_panama.txt
 archive/emirati_region.txt
 archive/emiratos_canarios.txt
+archive/emiria.txt
 archive/emisit_quidquam.txt
 archive/emisland.txt
 archive/emitt.txt
@@ -76481,6 +76485,7 @@ archive/epicallness.txt
 archive/epiccheezburga.txt
 archive/epicc_kids.txt
 archive/epicdoor.txt
+archive/epicenter_ailiance.txt
 archive/epicenter_of_prosperity.txt
 archive/epicgamerbattalion.txt
 archive/epicgameristania.txt
@@ -86907,6 +86912,7 @@ archive/fodlan_united_by_the_church_of_seiros.txt
 archive/fodohaj.txt
 archive/fodoyuc.txt
 archive/foederatarum.txt
+archive/foederatio_internationalis_scaccorum_fis.txt
 archive/foederatio_pedemontii.txt
 archive/foederatio_regionum_christianarum_renata.txt
 archive/foederatique_luciferius.txt
@@ -100368,6 +100374,7 @@ archive/greater_kingdom_of_dcny.txt
 archive/greater_kinland.txt
 archive/greater_kiraviat_empire.txt
 archive/greater_kiryion.txt
+archive/greater_klanicano.txt
 archive/greater_knossos.txt
 archive/greater_koaland.txt
 archive/greater_kokonadian_empire.txt
@@ -110427,6 +110434,7 @@ archive/homeof_freenations.txt
 archive/homeplace.txt
 archive/homeria.txt
 archive/homerland.txt
+archive/homertion.txt
 archive/homerton.txt
 archive/homerus_ladi.txt
 archive/homer_alabama_farm_collective.txt
@@ -137694,6 +137702,7 @@ archive/kvunland.txt
 archive/kvwkas.txt
 archive/kvya.txt
 archive/kv_2_empire.txt
+archive/kwaara.txt
 archive/kwabappa.txt
 archive/kwahak_bridge.txt
 archive/kwakru.txt
@@ -159601,6 +159610,7 @@ archive/monty_pythons_flying_circus.txt
 archive/monty_python_and_the_holy_grail.txt
 archive/mont_athos.txt
 archive/mont_pelerin_society.txt
+archive/mont_royal.txt
 archive/mont_saint_michel.txt
 archive/mont_st_michel.txt
 archive/monu.txt
@@ -169272,6 +169282,7 @@ archive/new_kansai.txt
 archive/new_kantalosis.txt
 archive/new_kanto.txt
 archive/new_kantrias.txt
+archive/new_kara.txt
 archive/new_karaloz.txt
 archive/new_karelia.txt
 archive/new_karma.txt
@@ -169309,6 +169320,7 @@ archive/new_kingdom_of_prussia.txt
 archive/new_kingston.txt
 archive/new_king_isle.txt
 archive/new_king_isles.txt
+archive/new_kirby_puppets_incorporated.txt
 archive/new_kitsune_order.txt
 archive/new_kitt_federation.txt
 archive/new_klob_atlantic.txt
@@ -187508,6 +187520,7 @@ archive/patriots.txt
 archive/patriots_bay.txt
 archive/patriots_for_better_nationstates.txt
 archive/patriots_for_sovereign_change.txt
+archive/patriots_front.txt
 archive/patriots_league.txt
 archive/patriots_of_liberty.txt
 archive/patriots_of_west_virginia.txt
@@ -192888,6 +192901,7 @@ archive/polenta.txt
 archive/poles.txt
 archive/polestar.txt
 archive/poleturf.txt
+archive/polevia.txt
 archive/pole_communiste_des_nations.txt
 archive/polfe.txt
 archive/polgaria.txt
@@ -200517,6 +200531,7 @@ archive/ragnorok.txt
 archive/ragodo.txt
 archive/ragope.txt
 archive/ragrandis.txt
+archive/ragsdale_region.txt
 archive/ragtag_region_of_randomness.txt
 archive/ragud.txt
 archive/raguj.txt
@@ -200698,6 +200713,7 @@ archive/raid_in_turn_international.txt
 archive/raid_liberty_alliance.txt
 archive/raid_mandala.txt
 archive/raid_me.txt
+archive/raid_me_lily.txt
 archive/raid_me_pl0x.txt
 archive/raid_me_uwu.txt
 archive/raid_of_dream.txt
@@ -215439,6 +215455,7 @@ archive/sacred_war.txt
 archive/sacred_wheat_farm_of_zamboni.txt
 archive/sacred_wrath_of_edyn.txt
 archive/sacre_bleu.txt
+archive/sacre_coeur.txt
 archive/sacre_human_federation.txt
 archive/sacrifice.txt
 archive/sacrifices_of_the_demonic_students.txt
@@ -215866,6 +215883,7 @@ archive/sainiti.txt
 archive/saint.txt
 archive/saintbax_union.txt
 archive/sainted_palace.txt
+archive/sainte_marie.txt
 archive/saintland.txt
 archive/saintly_roman_empire.txt
 archive/saintma_thobouroe.txt
@@ -235733,6 +235751,7 @@ archive/sultanate_of_asia.txt
 archive/sultanate_of_bandung_and_fifikubi.txt
 archive/sultanate_of_egypt.txt
 archive/sultanate_of_furqan.txt
+archive/sultanate_of_mindanao.txt
 archive/sultanate_of_nasur.txt
 archive/sultanate_of_oman.txt
 archive/sultanate_of_qaturah.txt
@@ -242811,6 +242830,7 @@ archive/terra_primus.txt
 archive/terra_promesa.txt
 archive/terra_prometida.txt
 archive/terra_proto_macedonia.txt
+archive/terra_provocans.txt
 archive/terra_pro_redditu.txt
 archive/terra_puns.txt
 archive/terra_realism.txt
@@ -260946,6 +260966,7 @@ archive/the_east_european_assembly.txt
 archive/the_east_european_democratic_alliance.txt
 archive/the_east_european_democratic_union.txt
 archive/the_east_frontiers.txt
+archive/the_east_gibraltar.txt
 archive/the_east_grestin_pact.txt
 archive/the_east_g_continent.txt
 archive/the_east_indian.txt
@@ -282463,6 +282484,7 @@ archive/the_national_federation_region.txt
 archive/the_national_football_conference.txt
 archive/the_national_football_league.txt
 archive/the_national_front.txt
+archive/the_national_front_of_america.txt
 archive/the_national_front_of_fascists.txt
 archive/the_national_gallery_of_serkovy.txt
 archive/the_national_geographic_society.txt
@@ -287553,6 +287575,7 @@ archive/the_panzerstanian_empire.txt
 archive/the_panzer_waltz.txt
 archive/the_pan_american_concordat.txt
 archive/the_pan_arab_union.txt
+archive/the_pan_asian_meridian.txt
 archive/the_pan_a_ram_empire.txt
 archive/the_pan_a_ram_empire_two.txt
 archive/the_pan_european_confederation.txt
@@ -347381,6 +347404,7 @@ archive/yezuleb.txt
 archive/yezur.txt
 archive/yezutu.txt
 archive/ye_darke_layke.txt
+archive/ye_lovely_anarchist_commune.txt
 archive/ye_newe_shoppe.txt
 archive/ye_newe_worlde.txt
 archive/ye_niglva_ponva.txt
