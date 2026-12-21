@@ -1,13 +1,17 @@
 [font=georgia][b]Commonwealth of the [nation]Kingdom of Walbard[/nation][/b][/font]
-Commanding the Seven Seas of NationStates
+[Font=courier][b]Commanding the Seven Seas of NationStates[/b][/font][hr][hr]
 
 [Font=Georgia][b]Political Capital[/b] of [region]The Empire of Walbard[/region][/font]
-[url=https://www.nationstates.net/region=Kingdom_of_Walbard]Walbard[/url] + [url=https://www.nationstates.net/region=The_United_Kingdom]UK[/url] + [url=https://www.nationstates.net/region=Kingdom_of_Valmorath]Valmorath[/url] + [url=https://www.nationstates.net/region=Kingdom_of_Arozodi]Arozodi[/url] + [url=https://www.nationstates.net/region=Kingdom_of_Tropica]Tropica[/url]
+[url=https://www.nationstates.net/region=Kingdom_of_Walbard]Walbard[/url], [url=https://www.nationstates.net/region=The_United_Kingdom]UK[/url], [url=https://www.nationstates.net/region=Kingdom_of_Valmorath]Valmorath[/url], [url=https://www.nationstates.net/region=Kingdom_of_Arozodi]Arozodi[/url], [url=https://www.nationstates.net/region=Kingdom_of_Tropica]Tropica[/url]
 
 [b]Founded: 25/11/2026[/b]
 
-HM the King: [nation]King Carlisle I[/nation]
-HM the Queen: [nation]Queen Amelie I[/nation]
+[hr]
+
+[Font=georgia]HM the King: [nation]King Carlisle I[/nation]
+HM the Queen: [nation]Queen Amelie I[/nation][/font]
+
+[hr]
 
 [Font=georgia]Walbard is a land of strength, growth, and community[/font]
 [b]Our Kingdom is new, but our history is legendary[/b]

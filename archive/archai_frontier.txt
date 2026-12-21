@@ -1,21 +1,9 @@
-&amp;gt;User %NATION% registered...
-&amp;gt;Run
-alert.(&quot;Welcome to Archai!&quot;); // display string message...
+[b][i][color=#ce3c3c]L[/color][color=#cd3c3c]i[/color][color=#cc3d3c]l[/color][color=#cc3d3c]y[/color] [color=#ca3e3c]r[/color][color=#c93e3c]a[/color][color=#c83e3c]i[/color][color=#c83f3c]d[/color][color=#c73f3c]s[/color][color=#c63f3c],[/color] [color=#c5403c]l[/color][color=#c4403c]i[/color][color=#c3403c]l[/color][color=#c2413c]y[/color] [color=#c1413b]r[/color][color=#c0423b]a[/color][color=#bf423b]i[/color][color=#be423b]d[/color][color=#bd433b]s[/color]
+[color=#bd433b]L[/color][color=#bc433b]i[/color][color=#bb443b]l[/color][color=#ba443b]y[/color] [color=#b9453b]a[/color][color=#b8453b]l[/color][color=#b7453b]l[/color] [color=#b6463b]t[/color][color=#b5463b]h[/color][color=#b4473b]e[/color] [color=#b2473b]w[/color][color=#b2473b]a[/color][color=#b1483b]y[/color]
+[color=#b0483b]O[/color][color=#af483b]h[/color][color=#ae493b],[/color] [color=#ad493b]w[/color][color=#ac4a3b]h[/color][color=#ab4a3b]a[/color][color=#ab4a3b]t[/color] [color=#a94b3a]f[/color][color=#a84b3a]u[/color][color=#a74c3a]n[/color] [color=#a64c3a]i[/color][color=#a54d3a]t[/color] [color=#a34d3a]i[/color][color=#a34e3a]s[/color] [color=#a14e3a]t[/color][color=#a04f3a]o[/color] [color=#9f4f3a]r[/color][color=#9e4f3a]i[/color][color=#9d503a]d[/color][color=#9c503a]e[/color]
+[color=#9c503a]I[/color][color=#9b513a]n[/color] [color=#99513a]a[/color] [color=#98523a]o[/color][color=#97523a]n[/color][color=#96533a]e[/color][color=#95533a]-[/color][color=#94533a]t[/color][color=#94543a]e[/color][color=#93543a]a[/color][color=#92543a]m[/color] [color=#905539]o[/color][color=#905539]p[/color][color=#8f5639]e[/color][color=#8e5639]n[/color] [color=#8d5639]r[/color][color=#8c5739]a[/color][color=#8b5739]i[/color][color=#8a5739]d[/color]
+[color=#895839]M[/color][color=#895839]e[/color][color=#885839]r[/color][color=#875939]r[/color][color=#865939]y[/color] [color=#855a39]C[/color][color=#845a39]h[/color][color=#835a39]r[/color][color=#825b39]i[/color][color=#815b39]s[/color][color=#815b39]t[/color][color=#805c39]m[/color][color=#7f5c39]a[/color][color=#7e5c39]s[/color] [color=#7d5d39]a[/color][color=#7c5d39]n[/color][color=#7b5e39]d[/color] [color=#7a5e38]h[/color][color=#795e38]a[/color][color=#785f38]p[/color][color=#775f38]p[/color][color=#765f38]y[/color] [color=#756038]h[/color][color=#746038]o[/color][color=#736138]l[/color][color=#736138]i[/color][color=#726138]d[/color][color=#716238]a[/color][color=#706238]y[/color][color=#6f6238]s[/color] [color=#6e6338]f[/color][color=#6d6338]r[/color][color=#6c6438]o[/color][color=#6b6438]m[/color] [url=region=lily][color=#6a6538]L[/color][color=#696538]i[/color][color=#686538]l[/color][color=#676638]y[/color][color=#676638]![/color][/i][/url]
 
-open.(&quot;Intro_Dispatch&quot;)
-
-W&amp;#821;e&amp;#821;l&amp;#824;c&amp;#823;o&amp;#820;m&amp;#821;e&amp;#820; t&amp;#820;o&amp;#823; A&amp;#823;r&amp;#823;c&amp;#821;ha&amp;#821;i&amp;#821;!&amp;#823;
----SAFETY NOT GUARANTEED IN 90.3% OF SYSTEMS---
-
-&amp;gt;Running Decoder...
-&amp;gt;Opening File...
-
-Welcome to Archai!
-Archa Inc. is not responsible for E&amp;#820;&amp;#850;&amp;#861;&amp;#770;&amp;#783;&amp;#806;&amp;#808;&amp;#841;&amp;#805;R&amp;#823;&amp;#780;&amp;#849;&amp;#836;&amp;#787;&amp;#778;&amp;#795;&amp;#828;&amp;#796;&amp;#791;&amp;#853;&amp;#825;&amp;#841;&amp;#804;R&amp;#821;&amp;#861;&amp;#808;&amp;#812;O&amp;#824;&amp;#783;&amp;#851;&amp;#802;&amp;#803;&amp;#839;&amp;#860;&amp;#797;R&amp;#821;&amp;#772;&amp;#857;&amp;#851;&amp;#841;&amp;#807;&amp;#793; when in E&amp;#820;&amp;#850;&amp;#861;&amp;#770;&amp;#783;&amp;#806;&amp;#808;&amp;#841;&amp;#805;R&amp;#823;&amp;#780;&amp;#849;&amp;#836;&amp;#787;&amp;#778;&amp;#795;&amp;#828;&amp;#796;&amp;#791;&amp;#853;&amp;#825;&amp;#841;&amp;#804;R&amp;#821;&amp;#861;&amp;#808;&amp;#812;O&amp;#824;&amp;#783;&amp;#851;&amp;#802;&amp;#803;&amp;#839;&amp;#860;&amp;#797;R&amp;#821;&amp;#772;&amp;#857;&amp;#851;&amp;#841;&amp;#807;&amp;#793;.
-When in Archai, you can:
-&amp;gt;Join the Government
-&amp;gt;Fight for your L&amp;#823;&amp;#842;&amp;#853;i&amp;#821;&amp;#777;&amp;#839;f&amp;#822;&amp;#787;&amp;#854;e&amp;#820;&amp;#783;&amp;#854; (RP)
-&amp;gt;Talk to e&amp;#823;&amp;#778;&amp;#799;n&amp;#820;&amp;#771;&amp;#801;t&amp;#822;&amp;#785;&amp;#857;i&amp;#822;&amp;#784;&amp;#815;t&amp;#822;&amp;#830;&amp;#806;i&amp;#821;&amp;#842;&amp;#841;e&amp;#824;&amp;#838;&amp;#797;s&amp;#821;&amp;#784;&amp;#827;
-
--ERROR-
-Ending Transmission...
+[color=#666638]W[/color][color=#656638]i[/color][color=#646738]t[/color][color=#646738]h[/color] [color=#626837]l[/color][color=#616837]o[/color][color=#606837]v[/color][color=#606937]e[/color][color=#5f6937],[/color]
+[nation]Audrey Lily[/nation], [nation]Liliarchy[/nation], [nation]Laururana[/nation], [nation]Triseria[/nation], new recruit [nation]Time Lord Victorious[/nation] from [region]Lily[/region]
+[nation]Nikos-Pikos[/nation] from [region]The West Pacific[/region] Armed Forces[/b]
