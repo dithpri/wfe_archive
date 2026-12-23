@@ -1,9 +1,5 @@
-[font=georgia][url=https://www.nationstates.net/region=Valmorath]Imperial Commonwealth[/url] of [nation]Valmorath[/nation][/font]
-Client Kingdom of the [nation=long]Walbard[/nation][hr]
+[font=georgia][color=navy][b]EMPIRE OF[/color] [color=orange]VALMORATH[/b][/color][/font]
+By Crown, by Steel, by Blood
 
-[font=georgia]By Mountain and Majesty we shall lead[/font]
-
-[Hr]
-
-HM the King: [nation]King Xander I[/nation]
-Ruling House: House of Varradon
+[b]His Majesty: [nation]Emperor Xander I[/nation][/b]
+Imperial Household: [nation]Varradon[/nation]

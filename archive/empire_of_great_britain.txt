@@ -1,29 +1,36 @@
 [hr]
 [b][color=#8B0000]THE EMPIRE OF GREAT BRITAIN[/color][/b]
-[i][color=#9CA3AF]Founded 28 July 2018 &middot; God Save the Empire![/color][/i]
+[i][color=#9CA3AF]Founded 28 July 2018 &middot; The British lore-building region.[/color][/i]
 [hr]
-[table=plain][tr][td][b][color=#8B0000]THE BBC[/color][/b]
-[i]British Broadcasting Corporation[/i]
-
-[b]Imperial Dispatch[/b]
-[list][*]Government hosts End of the Year Awards in 10 Downing Street
-[*]HM King George VII provides Royal Assent to the Net Zero Act 2026
-[*]New Party registered: The Liberal Party
-
-
-[*] [b]Nation of the Week:[/b] [nation]Traensoles[/nation] &amp; [nation]British South Windies[/nation]
-[*] [b]Lore Theme of the Week:[/b] Holidays &amp; Festivities
+[b][color=#8B0000]WRITE &amp; SHARE YOUR LORE[/color][/b]
+Every nation has a story. Make yours part of our Commonwealth!
+[list]
+[*] [b]DISCOVER:[/b] Build your nation&#39;s lore through our Daily Questions on the RMB!
+[*] [b]VOTE:[/b] Answer our twice-weekly [url=https://www.nationstates.net/page=polls/v=region:empire_of_great_britain]Polls[/url] about your nation!
+[*] [b]DOCUMENT:[/b] Share your nation&#39;s history on our [url=https://eogb.miraheze.org/wiki/Main_Page]Regional Wiki[/url]!
+[*] [b]CREATE:[/b] Enter our [url=https://www.nationstates.net/page=dispatch/id=2841863]Factbook Competitions[/url] and explore your nation in depth!
 [/list]
-[url=https://www.nationstates.net/page=dispatch/id=2642437][color=#B22222]Master Dispatch &raquo;[/color][/url][/td][td][b][color=#8B0000]WELCOME TO THE EMPIRE[/color][/b]
-New here? Do join us!
-[list][*]Join the [url=https://www.nationstates.net/page=un][color=#B22222]World Assembly[/color][/url].
-[*]Endorse [nation]Marquess of Marchmain[/nation].
-[*][url=https://gbi.freeforums.net/][color=#B22222]Apply for citizenship[/color][/url].
-[*]Join our [url=https://discord.gg/4gGRW54][color=#B22222]Discord[/color][/url].[/list]
-
-[b][color=#8B0000]WORLD ASSEMBLY WATCH[/color][/b]
-[b]GA:[/b] N/A
-[b]SC:[/b] For
-
-[/td][/tr][/table][hr]
-[i][color=#8B0000]A very warm welcome to you! Tea is served![/color][/i]
+[hr]
+[table=plain]
+[tr]
+[td][b][color=#8B0000]THEME OF THE WEEK[/color][/b]
+[b]Holidays &amp; Festivities[/b]
+[/td]
+[td][b][color=#8B0000]NATION OF THE WEEK[/color][/b]
+[nation]Traensoles[/nation]
+[nation]British South Windies[/nation]
+[/td]
+[td][b][color=#8B0000]FACTBOOK OF THE WEEK[/color][/b]
+[nation]Kriezcrieg[/nation]
+[url=https://forum.nationstates.net/viewtopic.php?f=23&amp;t=591332]Read the Factbook &raquo;[/url]
+[/td]
+[/tr]
+[/table]
+[hr]
+[b][color=#8B0000]BEYOND LORE-BUILDING? CONNECT![/color][/b]
+[list]
+[*] Join the [url=https://www.nationstates.net/page=un]World Assembly[/url].
+[*] Endorse [nation]Marquess of Marchmain[/nation].
+[*] [url=https://gbi.freeforums.net/]Apply for citizenship on our Regional Forum[/url].
+[*] [url=https://discord.gg/4gGRW54]Join our Imperial Discord Server[/url].
+[/list]
