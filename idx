@@ -1955,6 +1955,7 @@ archive/00002231.txt
 archive/2231fg.txt
 archive/2240s_british_empire.txt
 archive/2255pp.txt
+archive/2284.txt
 archive/2285_roleplay_region.txt
 archive/2300.txt
 archive/2300_ad.txt
@@ -8418,6 +8419,7 @@ archive/alliance_of_democratic_social_republics.txt
 archive/alliance_of_democratic_states.txt
 archive/alliance_of_democratic_unions.txt
 archive/alliance_of_democrats.txt
+archive/alliance_of_democrats_and_socialists.txt
 archive/alliance_of_dictating_dudes.txt
 archive/alliance_of_dictatorial_states.txt
 archive/alliance_of_dictators.txt
@@ -32916,6 +32918,7 @@ archive/blooming_dawn.txt
 archive/blooming_death.txt
 archive/blooming_islands.txt
 archive/bloomist_india.txt
+archive/bloomsvale.txt
 archive/bloom_into_you.txt
 archive/bloonia.txt
 archive/bloons.txt
@@ -46914,6 +46917,7 @@ archive/circle_of_protection.txt
 archive/circle_of_seren.txt
 archive/circle_of_the_doomned.txt
 archive/circle_peace.txt
+archive/circlion.txt
 archive/circolo_pararealistico.txt
 archive/circo_porto_harborland.txt
 archive/circularlum_galaxy.txt
@@ -104205,6 +104209,7 @@ archive/halcyon_in_exile.txt
 archive/halcyon_rising.txt
 archive/halcyon_starfront.txt
 archive/halcyon_system.txt
+archive/halcyon_technocratic_administrations.txt
 archive/haldaen_incorporated.txt
 archive/haldal.txt
 archive/haldalian_providences.txt
@@ -123658,6 +123663,7 @@ archive/iron_shores.txt
 archive/iron_skies.txt
 archive/iron_solaris.txt
 archive/iron_stark_empire.txt
+archive/iron_state.txt
 archive/iron_state_coalitions.txt
 archive/iron_steel_and_blood.txt
 archive/iron_swords.txt
@@ -140591,6 +140597,7 @@ archive/latum_alterum.txt
 archive/latunch_islands.txt
 archive/latuqi.txt
 archive/latveria.txt
+archive/latverian_empire.txt
 archive/latvia.txt
 archive/latvian_empire.txt
 archive/latvian_military_intelligence_agency.txt
@@ -149577,6 +149584,7 @@ archive/lux_et_veritas.txt
 archive/lux_immortalem.txt
 archive/lux_infortunii.txt
 archive/lux_invicta.txt
+archive/lux_lab.txt
 archive/lux_maris.txt
 archive/lux_orientis.txt
 archive/lux_risus.txt
@@ -182492,6 +182500,7 @@ archive/organization_of_independent_nations.txt
 archive/organization_of_independent_nations_ii.txt
 archive/organization_of_independent_states.txt
 archive/organization_of_islamic_cooperation.txt
+archive/organization_of_islamic_cooperation_2.txt
 archive/organization_of_islamic_nations.txt
 archive/organization_of_latin_american_states.txt
 archive/organization_of_liberal_nations.txt
@@ -192169,6 +192178,7 @@ archive/plebtopia.txt
 archive/pleb_empire.txt
 archive/plecuria.txt
 archive/pledgedates.txt
+archive/pledgistan.txt
 archive/pledo.txt
 archive/pleer.txt
 archive/plees.txt
@@ -207370,6 +207380,7 @@ archive/region_x6.txt
 archive/region_z.txt
 archive/region_zed.txt
 archive/regioperioch.txt
+archive/regios.txt
 archive/regiovanniland.txt
 archive/regio_apt.txt
 archive/regio_caesaris.txt
@@ -222243,6 +222254,7 @@ archive/shia_militia.txt
 archive/shia_state_of_sexy_gay_pride_parade.txt
 archive/shia_sunni.txt
 archive/shibacco.txt
+archive/shibalban_puppets.txt
 archive/shiban_nevada.txt
 archive/shibara_empire.txt
 archive/shibarian_alliance.txt
@@ -250670,6 +250682,7 @@ archive/the_better_islands.txt
 archive/the_better_land_of_middle_earth.txt
 archive/the_better_libertalia_but_less_liberal.txt
 archive/the_better_new_world_order.txt
+archive/the_better_pacific.txt
 archive/the_better_paracelsus.txt
 archive/the_better_past_beans_puppet_garage.txt
 archive/the_better_place.txt
@@ -289083,6 +289096,7 @@ archive/the_poorest_of_them_all.txt
 archive/the_poors.txt
 archive/the_pooters.txt
 archive/the_pootis_lands.txt
+archive/the_popcorn_dynasty.txt
 archive/the_popest_islands.txt
 archive/the_popes_domain.txt
 archive/the_popes_secret_stash.txt
@@ -298065,6 +298079,7 @@ archive/the_state_of_south_carolina.txt
 archive/the_state_of_superior.txt
 archive/the_state_of_taebar.txt
 archive/the_state_of_texas.txt
+archive/the_state_of_the_church.txt
 archive/the_state_of_the_power_hungry.txt
 archive/the_state_of_the_true_sith.txt
 archive/the_state_of_tribal_nibbas.txt
@@ -305005,6 +305020,7 @@ archive/the_united_reagans_of_the_west.txt
 archive/the_united_realm.txt
 archive/the_united_realms.txt
 archive/the_united_realms_of_agatha.txt
+archive/the_united_realms_of_arah.txt
 archive/the_united_realms_of_king_pepper.txt
 archive/the_united_realms_of_north_america.txt
 archive/the_united_realms_of_ros_montis.txt
@@ -308859,6 +308875,7 @@ archive/the_world_socialist_assembly.txt
 archive/the_world_socialist_commonwealth.txt
 archive/the_world_socialist_empire.txt
 archive/the_world_socialist_league.txt
+archive/the_world_socialist_movement.txt
 archive/the_world_socialist_republic.txt
 archive/the_world_society.txt
 archive/the_world_sounds_so_quiet_here.txt
@@ -341113,6 +341130,7 @@ archive/wilderness_of_the_highlands.txt
 archive/wilderness_of_the_islands.txt
 archive/wilderness_of_the_outback.txt
 archive/wilderness_reach.txt
+archive/wilderness_space.txt
 archive/wilderwest.txt
 archive/wildest.txt
 archive/wilde_march.txt
