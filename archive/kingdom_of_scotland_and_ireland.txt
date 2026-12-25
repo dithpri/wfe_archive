@@ -1,14 +1,1 @@
-[b]Welcome to the Kingdom of [color=blue]Scotland[/color] and [color=green]Ireland[/color][/b]
-
-[hr][hr]
-
-King of Scotland and Ireland: [nation]King Carlisle I[/nation]
-Queen of Scotland and Ireland: [nation]Queen Amelie I[/nation]
-
-[hr]
-
-Ruling House: [nation]Stuart Dynasty[/nation]
-
-[hr]
-
-Scotland and Ireland are countries of [region]the United Kingdom[/region]
+Got Yaz
