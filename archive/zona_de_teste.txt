@@ -16,21 +16,20 @@ Ministra da Cultura: [nation]Ipe7[/nation]
 Ministra do Mercado: [nation]Ipe8[/nation]
 Inspetor: [nation]Ipe3[/nation]
 [hr]
-[color=#E3B341][b]RANK (26/12)[/b][/color]
-1&ordm; [nation]Ipe6[/nation] &#151; [b]0,744[/b]
-2&ordm; [nation]Ipe5[/nation] &#151; 0,727
-3&ordm; [nation]Sistema Solar[/nation] &#151; 0,722
-4&ordm; [nation]Ipe7[/nation] &#151; 0,716
-5&ordm; [nation]Ipe2[/nation] &#151; 0,708
-6&ordm; [nation]Ipe1[/nation] &#151; 0,680
-7&ordm; [nation]Ipe4[/nation] &#151; 0,657
-8&ordm; [nation]Dominio do Fernando[/nation] &#151; 0,567
-9&ordm; [nation]Ipe3[/nation] &#151; 0,443
-10&ordm; [nation]Ipe9[/nation] &#151; 0,418
-11&ordm; [nation]Ipe8[/nation] &#151; 0,392
+[color=#E3B341][b]RANK (27/12)[/b][/color]
+1&ordm; [nation]Ipe6[/nation] &#151; [b]0,738[/b]
+2&ordm; [nation]Ipe1[/nation] &#151; 0,728
+3&ordm; [nation]Ipe7[/nation] &#151; 0,719
+4&ordm; [nation]Ipe5[/nation] &#151; 0,719
+5&ordm; [nation]Ipe2[/nation] &#151; 0,712
+6&ordm; [nation]Sistema Solar[/nation] &#151; 0,703
+7&ordm; [nation]Ipe4[/nation] &#151; 0,661
+8&ordm; [nation]Dominio do Fernando[/nation] &#151; 0,573
+9&ordm; [nation]Ipe3[/nation] &#151; 0,437
+10&ordm; [nation]Ipe9[/nation] &#151; 0,423
+11&ordm; [nation]Ipe8[/nation] &#151; 0,371
 [hr]
-[b]Enquete 331640:[/b] Calibrado 2;
-outros modelos 1 cada.
+Enquete 331640: Calibrado/Autorit&aacute;rio/Outro 2; Liberal/Socialista/Verde/Anarquista 1 cada (total 10)
 [hr]
 [url=https://www.nationstates.net/page=dispatch/id=2842763]Comece aqui[/url]
 [url=https://www.nationstates.net/page=dispatch/id=2842769]Constitui&ccedil;&atilde;o[/url]
