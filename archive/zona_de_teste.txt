@@ -16,18 +16,18 @@ Ministra da Cultura: [nation]Ipe7[/nation]
 Ministra do Mercado: [nation]Ipe8[/nation]
 Inspetor: [nation]Ipe3[/nation]
 [hr]
-[color=#E3B341][b]RANK (27/12)[/b][/color]
-1&ordm; [nation]Ipe6[/nation] &#151; [b]0,738[/b]
-2&ordm; [nation]Ipe1[/nation] &#151; 0,728
-3&ordm; [nation]Ipe7[/nation] &#151; 0,719
-4&ordm; [nation]Ipe5[/nation] &#151; 0,719
-5&ordm; [nation]Ipe2[/nation] &#151; 0,712
+[color=#E3B341][b]RANK (28/12)[/b][/color]
+1&ordm; [nation]Ipe6[/nation] &#151; [b]0,741[/b]
+2&ordm; [nation]Ipe1[/nation] &#151; 0,732
+3&ordm; [nation]Ipe5[/nation] &#151; 0,721
+4&ordm; [nation]Ipe7[/nation] &#151; 0,720
+5&ordm; [nation]Ipe2[/nation] &#151; 0,705
 6&ordm; [nation]Sistema Solar[/nation] &#151; 0,703
-7&ordm; [nation]Ipe4[/nation] &#151; 0,661
+7&ordm; [nation]Ipe4[/nation] &#151; 0,679
 8&ordm; [nation]Dominio do Fernando[/nation] &#151; 0,573
 9&ordm; [nation]Ipe3[/nation] &#151; 0,437
-10&ordm; [nation]Ipe9[/nation] &#151; 0,423
-11&ordm; [nation]Ipe8[/nation] &#151; 0,371
+10&ordm; [nation]Ipe9[/nation] &#151; 0,421
+11&ordm; [nation]Ipe8[/nation] &#151; 0,373
 [hr]
 Enquete 331640: Calibrado/Autorit&aacute;rio/Outro 2; Liberal/Socialista/Verde/Anarquista 1 cada (total 10)
 [hr]
