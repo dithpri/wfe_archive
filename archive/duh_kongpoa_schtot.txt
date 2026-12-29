@@ -1,9 +1,12 @@
 Card farming region for [nation]Soantrias[/nation] - telegram her for card inquiries!
 We list cards automatically on the auction house for the following values:
-Common: 0.03
+Common: 0.02
 Uncommon: 0.08
 Rare: 0.15
 Ultra-Rare: 0.30
 Epic: 0.75
+Season 3: x2 Multiplier
+Season 2: x10 Multiplier
+Season 1: x20 Multiplier
 We only keep cards listed for so long before junking them.
 Cards might be listed higher depending on market value, and we might make one cheaper if you ask [nation]Soantrias[/nation] really nicely! (and are not fascist, we don&#39;t like fascists)
