@@ -16,7 +16,7 @@ Ministra da Cultura: [nation]Ipe7[/nation]
 Ministra do Mercado: [nation]Ipe8[/nation]
 Inspetor: [nation]Ipe3[/nation]
 [hr]
-RANK 28/12 18h: 1 [nation]ipe6[/nation] 0,747 2 [nation]ipe1[/nation] 0,733 3 [nation]ipe7[/nation] 0,730 4 [nation]ipe5[/nation] 0,721 5 [nation]ipe2[/nation] 0,705 6 [nation]sistema_solar[/nation] 0,703 7 [nation]ipe4[/nation] 0,680 8 [nation]dominio_do_fernando[/nation] 0,573 9 [nation]ipe3[/nation] 0,437 10 [nation]ipe9[/nation] 0,409 11 [nation]ipe8[/nation] 0,378
+RANK 30/12 03:30: 1 [nation]ipe6[/nation] 0,768, 2 [nation]ipe1[/nation] 0,747, 3 [nation]ipe7[/nation] 0,730, 4 [nation]ipe5[/nation] 0,721, 5 [nation]ipe2[/nation] 0,713, 6 [nation]sistema_solar[/nation] 0,703, 7 [nation]ipe4[/nation] 0,701, 8 [nation]dominio_do_fernando[/nation] 0,573, 9 [nation]ipe3[/nation] 0,446, 10 [nation]ipe9[/nation] 0,409, 11 [nation]ipe8[/nation] 0,378.
 [hr]
 Enquete 331640: Calibrado/Autorit&aacute;rio/Outro 2; Liberal/Socialista/Verde/Anarquista 1 cada (total 10)
 [hr]
