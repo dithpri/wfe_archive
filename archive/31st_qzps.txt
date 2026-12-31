@@ -9,6 +9,9 @@
 &#149; Unimportant yet somewhat Congruent and a Competent Occifer.
 -[nation]Qzs089[/nation]
 
+&#149; Pannonia-Carpathian Officer
+- [nation]Pannonia-Carpathia[/nation]
+
 &#149; Algodiese Default Officer
 - [nation]Algodoo[/nation]
 

@@ -1,3 +1,6 @@
-Belle Epoque is a [region]Wintercrest[/region] RP.
-The year is 1890; each year is two weeks
-There are no major events
+[table=plain][tr][td][color=purple][b]Belle Epoque[/color][/b] is a [region]Wintercrest[/region] RP.[/td][/tr]
+[tr][td]Each year is [u]two weeks[/u] [url=https://compupro.github.io/rp-time-calculator/?daysperyear=14&amp;lastdatechange=1798761600000&amp;lastdateepoch=-2524521600000&amp;fixedyears=false](find current date here)[/url]
+[/td][td][color=blue]Year: [b]1890[/b][/color][/td][/tr]
+[tr][td][color=green]There are no major events[/color][/td]
+[td][color=red]There are no wars (I think)[/color][/td][/tr]
+[/table]
