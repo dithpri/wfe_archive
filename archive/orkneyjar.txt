@@ -5,10 +5,18 @@
 [*]Click [url=page=un]Join the World Assembly[/url] and verify your email (1 WA nation per player).
 [*]Visit [nation]Rousay[/nation], scroll to the bottom, and click [b]&quot;Endorse Rousay&quot;[/b].
 [/list]
-[i]Doing so improves regional security and strengthens our influence in the WA. There are no regional endorsement limits.[/i]
+[i]Doing so improves regional security and strengthens our influence in the WA.[/i]
+
+[hr]
+
+New nations arriving in [region]Orkneyjar[/region] are frequently bombarded by unauthorized recruitment telegrams from foreign realms.
+[list]
+[*]Go to your [url=page=telegrams]Telegrams[/url] page and select [b]Preferences[/b] (or go directly to [url=page=tg_settings]Telegram Preferences[/url]).
+[*]Locate the [b]Recruitment[/b] category and set it to [b]Block All[/b].
+[*]Click [b]Update Filter[/b] before leaving the page to seal your borders.
+[/list]
+[hr]
+
+
 
 [b]Current WA Vote:[/b] [url=page=ga]Indigenous Land Rights[/url] &#151; [b][color=#b30000]VOTE AGAINST[/color][/b] ([url=https://www.nationstates.net/page=dispatch/id=2843868]Official Delegate Directive[/url])
-
-Orkney [b](/&amp;#712;&amp;#596;&amp;#720;rkni/)[/b], also known as the Orkney Islands, is an archipelago off the north coast of mainland Scotland.
-
-Part of the Northern Isles, Orkney is 10 miles (16 km) north of Caithness and has about 70 islands, of which 20 are inhabited.

@@ -4,6 +4,8 @@
 
 [b] Founded: May 8th - 2025 [/b]
 
+#Aceon2027
+
 [hr]
 
 [b]| REGIONAL GOVERNMENT |[/b]
@@ -13,10 +15,10 @@
 [i][b]Secretary General:[/b][/i] [nation]Neo American Union[/nation] (Elect: Sept. 21st, 2027)
 [i][b]Chancellor/WA Delegate:[/b][/i] [nation]Imperii Feminam[/nation] (Elect: May. 19th, 2027) 
 
-[i][b]Foreign Affairs Minister:[/b][/i] [nation]Alezdotyre[/nation] (Elect: Jan. 4th)
-[i][b]Defense Minister:[/b][/i] [nation]New Optus[/nation] (Elect: Jan. 10th)
-[i][b]Domestic Affairs Minister:[/b][/i] [nation]Lageos[/nation] (Elect: Jan. 16th)
-[i][b]Communications Minister:[/b][/i] [nation]Phat Tai[/nation] (Elect: Jan. 22nd)
+[i][b]Foreign Affairs Minister:[/b][/i] [nation]Alezdotyre[/nation] (Elect: Jan. 6th)
+[i][b]Defense Minister:[/b][/i] [nation]New Optus[/nation] (Elect: Jan. 12th)
+[i][b]Domestic Affairs Minister:[/b][/i] [nation]Lageos[/nation] (Elect: Jan. 18th)
+[i][b]Communications Minister:[/b][/i] [nation]Phat Tai[/nation] (Elect: Jan. 24th)
 
 [i][b]First Justice:[/b][/i] [nation]Holy Barbarian Empire[/nation]
 [i][b]Second Justice:[/b][/i] [nation]Vhodesa[/nation]
