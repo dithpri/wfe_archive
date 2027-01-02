@@ -16,7 +16,7 @@ Ministra da Cultura: [nation]Ipe7[/nation]
 Ministra do Mercado: [nation]Ipe8[/nation]
 Inspetor: [nation]Ipe3[/nation]
 [hr]
-[b]Rank 01/01 03:30[/b] 1 Ipe6 0,779|2 Ipe1 0,756|3 Ipe7 0,735|4 Ipe4 0,735|5 Ipe5 0,726|6 Ipe2 0,716|7 Sistema Solar 0,703|8 Dominio do Fernando 0,573|9 Ipe3 0,446|10 Ipe9 0,409|11 Ipe8 0,378
+[b]Rank 02/01 03:30[/b] 1 Ipe6 0,780|2 Ipe1 0,758|3 Ipe4 0,742|4 Sistema Solar 0,735|5 Ipe7 0,733|6 Ipe5 0,727|7 Ipe2 0,719|8 Dominio do Fernando 0,573|9 Ipe3 0,446|10 Ipe9 0,409|11 Ipe8 0,378
 [hr]
 Enquete 331640: Calibrado/Autorit&aacute;rio/Outro 2; Liberal/Socialista/Verde/Anarquista 1 cada (total 10)
 [hr]
